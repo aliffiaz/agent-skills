@@ -1,0 +1,6 @@
+# Backend, API and business logic
+Trace untrusted input to SQL/NoSQL queries, shell commands, templates, filesystem paths, deserialization, regex and outbound HTTP. Check parameterization, schema/type/length validation, safe path resolution, SSRF destination restrictions and redirect handling; ORM usage alone is insufficient.
+Review endpoint auth coverage, rate limits, resource/body limits, pagination, error leakage, debug endpoints, CORS origin/credentials handling, CSRF for ambient credentials, WebSocket auth, webhook signatures and replay protection. Check response field allowlists and sensitive logging.
+Uploads: size, extension, MIME/signature, filename, storage permissions, signed URL expiry, archive extraction and document processing; prevent executable content in trusted origins.
+Data: database least privilege, row-level security where relevant, tenant isolation, encryption requirements, backup access, retention and deletion. Avoid serializing hashes, tokens or confidential metadata.
+Business logic: server-derived prices, payment verification, refund and coupon abuse, reward balances, idempotency, replay, race conditions, transaction boundaries, negative quantities and workflow transitions. Verify server/database constraints; test with synthetic records only and approval for state changes.
